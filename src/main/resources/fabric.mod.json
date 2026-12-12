@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "shopmod",
+  "version": "1.0.0",
+  "name": "Shop Mod",
+  "description": "Экономика, магазин и продажа предметов",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.shopmod.ShopMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
